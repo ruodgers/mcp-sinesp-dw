@@ -2426,10 +2426,48 @@ async def api_login_status(request: Request):
 
 
 async def api_logout(request: Request):
+    global LOGIN_PROC
+    import shutil
+
+    if LOGIN_PROC is not None and LOGIN_PROC.poll() is None:
+        try:
+            LOGIN_PROC.terminate()
+        except Exception:
+            pass
+        LOGIN_PROC = None
+
+    # Encerra sessão no servidor (SSO/MicroStrategy) antes de apagar os cookies locais
     if sinesp.STATE.exists():
-        sinesp.STATE.unlink()
+        try:
+            sm = sinesp.SinespSessionManager()
+            cli = sm.criar_cliente_http()
+            dw_url = os.getenv("SINESP_DW_URL", "https://dw.sinesp.gov.br/DWSINESP/").rstrip("/") + "/"
+            for url_out in (
+                f"{dw_url}servlet/mstrWeb?evt=3008",
+                "https://seguranca.sinesp.gov.br/sinesp-seguranca/logout.jsf",
+            ):
+                try:
+                    cli.get(url_out, timeout=4.0)
+                except Exception:
+                    pass
+        except Exception:
+            pass
+        try:
+            sinesp.STATE.unlink()
+        except Exception:
+            pass
+
     sinesp.limpar_catalogo_dw()
     sinesp.ESTRUTURA_SINESP.clear()
+
+    # Limpa o perfil do Edge para evitar auto-login na mesma conta ao entrar novamente
+    profile_dir = BASE_DIR / ".edge_profile"
+    shutil.rmtree(profile_dir, ignore_errors=True)
+    try:
+        (BASE_DIR / ".force_fresh_login").write_text("1", encoding="utf-8")
+    except Exception:
+        pass
+
     return JSONResponse({"ok": True})
 
 

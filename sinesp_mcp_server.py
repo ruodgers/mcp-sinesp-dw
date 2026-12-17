@@ -1355,6 +1355,7 @@ async def _preencher_credenciais_cdp(
 # --------------------------------------------------------------------------
 async def login_manual():
     """Abre o Microsoft Edge real (com preenchimento automático de CPF/OTP quando configurado) e salva a sessão."""
+    import shutil
     from dotenv import load_dotenv
     from playwright.async_api import async_playwright
 
@@ -1362,6 +1363,16 @@ async def login_manual():
     log("Iniciando navegador para autenticação no SINESP DW...")
 
     profile_dir = BASE_DIR / ".edge_profile"
+    force_fresh_file = BASE_DIR / ".force_fresh_login"
+    usar_inprivate = False
+    if force_fresh_file.exists() or not STATE.exists():
+        try:
+            force_fresh_file.unlink(missing_ok=True)
+        except Exception:
+            pass
+        shutil.rmtree(profile_dir, ignore_errors=True)
+        if profile_dir.exists() and any(profile_dir.iterdir()):
+            usar_inprivate = True
     profile_dir.mkdir(parents=True, exist_ok=True)
     login_user = os.getenv("SINESP_LOGIN_USER", "").strip()
     totp_secret = os.getenv("SINESP_TOTP_SECRET", "").strip()
@@ -1370,16 +1381,19 @@ async def login_manual():
 
     if msedge_exe:
         port = _porta_livre()
+        edge_args = [
+            msedge_exe,
+            f"--remote-debugging-port={port}",
+            f"--user-data-dir={profile_dir}",
+            "--no-first-run",
+            "--no-default-browser-check",
+            "--start-maximized",
+        ]
+        if usar_inprivate:
+            edge_args.append("--inprivate")
+        edge_args.append(LOGIN_URL)
         proc = subprocess.Popen(
-            [
-                msedge_exe,
-                f"--remote-debugging-port={port}",
-                f"--user-data-dir={profile_dir}",
-                "--no-first-run",
-                "--no-default-browser-check",
-                "--start-maximized",
-                LOGIN_URL,
-            ],
+            edge_args,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )

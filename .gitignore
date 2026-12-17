@@ -1,0 +1,34 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Credenciais, sessão e perfil do navegador
+.env
+sinesp_state.json
+*.session.json
+.edge_profile/
+
+# Dados dinâmicos, agendamentos e catálogos locais por conta
+agendamentos/
+agendamentos.json
+catalogo_completo_dw.json
+
+# Downloads e saídas locais
+downloads/
+*.png
+!logo_sinesp.png
+*.pdf
+*.xlsx
+*.csv
+
+# Arquivos auxiliares locais
+Arquivos_iniciais/
+manual_da_colega.md
+
+# Cache Python e logs
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.pytest_cache/

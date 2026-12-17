@@ -1,0 +1,4321 @@
+{
+  "banco de dados diario": {
+    "ok": true,
+    "relatorio": "banco de dados diario",
+    "document_id": "211AF8C0E14E9A48F76FDF9EB7C23083",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "W9C00FF445FA44EC2B5AB2EDA06EF6A55",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W3B8B0B3D4DC949E3995275C8128C28D9",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Data Início Fato",
+        "raw_titulo": "Data Início Fato (1/10/2026 a 31/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/10/2026",
+          "para": "31/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WBB49E44E484F408CA917C10BD5263E4A",
+        "srcid": "1438FEE14321098A5088F482B8A07628"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/10/2026 a 4/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/10/2026",
+          "para": "4/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WD70576C756144C8EA5F246DE3A3C4E4C",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Nr Registro BO",
+        "raw_titulo": "Nr Registro BO (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W5463E9F3DBFB4B61863BAE57BED89161",
+        "srcid": "000CF52E44D964200CB3C9BC354D2A8C"
+      }
+    ],
+    "total_filtros": 5,
+    "fonte": "inspecao_ao_vivo"
+  },
+  "ARMAS_RELATÓRIO": {
+    "ok": true,
+    "relatorio": "ARMAS_RELATÓRIO",
+    "document_id": "0CF72C7D11EC5457754F0080EF4515F8",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2021"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "DROGAS - TRÁFICO",
+          "DROGAS - CONSUMO PESSOAL"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "NOV"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (12/11/2021 a 15/11/2021)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "12/11/2021",
+          "para": "15/11/2021"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_ARMAS_RELAT_RIO.png",
+    "atualizado_em": "2026-10-05 17:03:55"
+  },
+  "banco de dados diario tipico": {
+    "ok": true,
+    "relatorio": "banco de dados diario tipico",
+    "document_id": "FBF338FCE34D0BC2DF6AAB8CB32FD683",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "W9C00FF445FA44EC2B5AB2EDA06EF6A55",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W3B8B0B3D4DC949E3995275C8128C28D9",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Data Início Fato",
+        "raw_titulo": "Data Início Fato (1/5/2026 a 30/5/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/5/2026",
+          "para": "30/5/2026"
+        },
+        "pesquisavel": false,
+        "key": "WBB49E44E484F408CA917C10BD5263E4A",
+        "srcid": "1438FEE14321098A5088F482B8A07628"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/5/2026 a 30/5/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/5/2026",
+          "para": "30/5/2026"
+        },
+        "pesquisavel": false,
+        "key": "WD70576C756144C8EA5F246DE3A3C4E4C",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Nr Registro BO",
+        "raw_titulo": "Nr Registro BO (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W5463E9F3DBFB4B61863BAE57BED89161",
+        "srcid": "000CF52E44D964200CB3C9BC354D2A8C"
+      },
+      {
+        "filtro": "Tipo Natureza",
+        "raw_titulo": "Tipo Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "TÍPICA"
+        ],
+        "pesquisavel": true,
+        "key": "W771FC30CE4AE42E385F8AF404D196600",
+        "srcid": "65D3611E4D47B65A68D3D8B5FD43F53E"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_banco_de_dados_diario_tipico.png",
+    "atualizado_em": "2026-10-05 17:04:16"
+  },
+  "DROGAS_RELATORIO": {
+    "ok": true,
+    "relatorio": "DROGAS_RELATORIO",
+    "document_id": "22AFBD1F11EC545698180080EF4514F7",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2024"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "DROGAS - TRÁFICO",
+          "DROGAS - CONSUMO PESSOAL"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "NOV"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (23/11/2024 a 26/11/2024)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "23/11/2024",
+          "para": "26/11/2024"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_DROGAS_RELATORIO.png",
+    "atualizado_em": "2026-10-05 17:04:27"
+  },
+  "ESTUPRO_RELATORIO": {
+    "ok": true,
+    "relatorio": "ESTUPRO_RELATORIO",
+    "document_id": "22AFF45011EC545652010080EF4514F6",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2022"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (7 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "ESTUPRO",
+          "ESTUPRO COLETIVO - AUMENTO DE PENA - CONCURSO DE AGENTES",
+          "ESTUPRO COM PRESUNÇÃO DE VIOLÊNCIA",
+          "ESTUPRO CORRETIVO - AUMENTO DE PENA - CONTROLE DE COMPORTAMENTO SOCIAL OU SEXUAL DA VÍTIMA",
+          "ESTUPRO DE VULNERÁVEL",
+          "ESTUPRO DE VULNERÁVEL QUALIFICADO",
+          "ESTUPRO QUALIFICADO"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "SET"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/9/2022 a 5/10/2022)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/9/2022",
+          "para": "5/10/2022"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WF76318C6C0F248BDBF17FF49482AD584",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_ESTUPRO_RELATORIO.png",
+    "atualizado_em": "2026-10-05 17:04:38"
+  },
+  "EXTORSÃO_SEQ_RELATORIO": {
+    "ok": true,
+    "relatorio": "EXTORSÃO_SEQ_RELATORIO",
+    "document_id": "B47A9D47E14927E5989E6B94CF5C6E3C",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2022"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (3 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "EXTORSÃO \"SEQUESTRO RELÂMPAGO\"",
+          "SEQUESTRO E CÁRCERE PRIVADO",
+          "EXTORSÃO MEDIANTE SEQUESTRO"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (2 Selecionados)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "ABR",
+          "MAR"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/3/2022 a 5/4/2022)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/3/2022",
+          "para": "5/4/2022"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WF76318C6C0F248BDBF17FF49482AD584",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_EXTORS_O_SEQ_RELATORIO.png",
+    "atualizado_em": "2026-10-05 17:04:48"
+  },
+  "LESAO CORPORAL_RELATORIO": {
+    "ok": true,
+    "relatorio": "LESAO CORPORAL_RELATORIO",
+    "document_id": "22AF793111EC5456DBD90080EF4514F7",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2022"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "LESÃO CORPORAL"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "SET"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/9/2022 a 5/10/2022)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/9/2022",
+          "para": "5/10/2022"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WF76318C6C0F248BDBF17FF49482AD584",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_LESAO_CORPORAL_RELATORIO.png",
+    "atualizado_em": "2026-10-05 17:05:00"
+  },
+  "LOCALIZACAO DE VEICULOS_RELATORIO": {
+    "ok": true,
+    "relatorio": "LOCALIZACAO DE VEICULOS_RELATORIO",
+    "document_id": "22AED42611EC5456453B0080EF4514FF",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (2 Selecionados)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2023",
+          "2025"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "LOCALIZAÇÃO DE VEÍCULO"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "JUN"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/6/2025 a 1/7/2025)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/6/2025",
+          "para": "1/7/2025"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WF76318C6C0F248BDBF17FF49482AD584",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_LOCALIZACAO_DE_VEICULOS_RELATORIO.png",
+    "atualizado_em": "2026-10-05 17:05:10"
+  },
+  "ROUBO E FURTO_INDICADORES_RELATORIO": {
+    "ok": true,
+    "relatorio": "ROUBO E FURTO_INDICADORES_RELATORIO",
+    "document_id": "22AF41AF11EC5456B3660080EF4514F7",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [],
+    "total_filtros": 0,
+    "fonte": "inspecao_ao_vivo"
+  },
+  "TENTATIVA DE HOMICIDIO_RELATORIO": {
+    "ok": true,
+    "relatorio": "TENTATIVA DE HOMICIDIO_RELATORIO",
+    "document_id": "22AF089D11EC54560E9A0080EF4514FF",
+    "pasta": "RELATORIOS DIARIOS - BA E INDICADORES",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2023"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (3 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "HOMICÍDIO",
+          "HOMICÍDIO - FEMINICÍDIO",
+          "HOMICÍDIO DOLOSO"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "FEV"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/2/2023 a 5/3/2023)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/2/2023",
+          "para": "5/3/2023"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WF76318C6C0F248BDBF17FF49482AD584",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_TENTATIVA_DE_HOMICIDIO_RELATORIO.png",
+    "atualizado_em": "2026-10-05 17:05:33"
+  },
+  "ACUSADOS": {
+    "ok": true,
+    "relatorio": "ACUSADOS",
+    "document_id": "04AE29FCB44E3E479C05CCB0D31A5316",
+    "pasta": "RELATÓRIOS MENSAIS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (Todos)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2023 a 31/12/2023)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2023",
+          "para": "31/12/2023"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Participação Envolvido",
+        "raw_titulo": "Participação Envolvido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SUPOSTO_AUTOR_INFRATOR"
+        ],
+        "pesquisavel": true,
+        "key": "WF086BBD0406F4301ABE7EAA098BEC395",
+        "srcid": "8E8514C04952652D64E13D8CCA24377B"
+      },
+      {
+        "filtro": "Nome Delegacia Registro",
+        "raw_titulo": "Nome Delegacia Registro (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFBB9294F8F3F4D2089D9DCD1EC75C49D",
+        "srcid": "8B7153934B8AC7A2ABB9C285342F1027"
+      },
+      {
+        "filtro": "Envolvido Relacionado Raça/Cor",
+        "raw_titulo": "Envolvido Relacionado Raça/Cor (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W2A11DC563FFA48879DE8DB83D5C6C7CE",
+        "srcid": "303E56ED4BD474834063E581CB27F14A"
+      },
+      {
+        "filtro": "Envolvido Profissão",
+        "raw_titulo": "Envolvido Profissão (69 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Analista de Contas Médicas",
+          "Assistente de Contas Médicas",
+          "Auditor de Contas Médicas",
+          "Auxiliar de Contas Médicas",
+          "Biomédico",
+          "Chefe de Plantão Médico",
+          "Coordenador de Contas Médicas",
+          "Coordenador Médico",
+          "Engenheiro Biomédico",
+          "Gerente Médico",
+          "Médico",
+          "Médico Acupunturista",
+          "Médico Alergologista",
+          "Médico Ambulatorial",
+          "Médico Anestesista",
+          "Médico Auditor",
+          "Médico Cardiologista",
+          "Médico Cirurgião",
+          "Médico Cirurgião Plástico",
+          "Médico Cirurgião Torácico",
+          "Médico Cirurgião Vascular",
+          "Médico Clínico Geral",
+          "Médico Colonoscopista",
+          "Médico Dermatologista",
+          "Médico do Esporte",
+          "Médico do Trabalho",
+          "Médico Ecocardiografista",
+          "Médico Emergencista",
+          "Médico Endocrinologista",
+          "Médico Esteticista",
+          "Médico Fisiatra",
+          "Médico Gastroenterologista",
+          "Médico Gastropediatra",
+          "Médico Geneticista",
+          "Médico Geriatra",
+          "Médico Ginecologista",
+          "Médico Hebiatra",
+          "Médico Hematologista",
+          "Médico Hemoterapeuta",
+          "Médico Homeopata",
+          "Médico Imunologista",
+          "Médico Infectologista",
+          "Médico Intensivista",
+          "Médico Legista",
+          "Médico Mamografista",
+          "Médico Mastologista",
+          "Médico Nefrologista",
+          "Médico Neurocirurgião",
+          "Médico Neurologista",
+          "Médico Nutrólogo",
+          "Médico Obstetra",
+          "Médico Oftalmologista",
+          "Médico Oncologista",
+          "Médico Ortomolecular",
+          "Médico Ortopedista",
+          "Médico Otorrinolaringologista",
+          "Médico Pediatra",
+          "Médico Plantonista",
+          "Médico Pneumologista",
+          "Médico Proctologista",
+          "Médico Psiquiatra",
+          "Médico Radiologista",
+          "Médico Regulador",
+          "Médico Reumatologista",
+          "Médico Traumatologista",
+          "Médico Ultrassonografista",
+          "Médico Urologista",
+          "Médico Visitador",
+          "Técnico de Equipamentos Médicos"
+        ],
+        "pesquisavel": true,
+        "key": "WB497104C161E40E684A1F93F2F59F8FF",
+        "srcid": "D85B3A6344737638D87274B55207EB78"
+      }
+    ],
+    "total_filtros": 10,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_ACUSADOS.png",
+    "atualizado_em": "2026-10-05 17:05:43"
+  },
+  "ARMAS MENSAL": {
+    "ok": true,
+    "relatorio": "ARMAS MENSAL",
+    "document_id": "0357C4ED7B4D17CDF549ECACD0010E79",
+    "pasta": "RELATÓRIOS MENSAIS",
+    "filtros": [
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2022 a 31/12/2022)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2022",
+          "para": "31/12/2022"
+        },
+        "pesquisavel": false,
+        "key": "W638ADB9E0626431B9ED6F6316DBA21E6",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2022"
+        ],
+        "pesquisavel": true,
+        "key": "WC61B42A11FD84031BC412B4A8C6F8457",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WB9E661DFD5BD4412A3C4694E944288FB",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Objeto",
+        "raw_titulo": "Grupo Objeto (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Arma de Fogo"
+        ],
+        "pesquisavel": true,
+        "key": "W4DB5E8C3FB154D2B858F4FEF538B4795",
+        "srcid": "2103559F487110A6D392168947F720C0"
+      },
+      {
+        "filtro": "Ind Apreendido",
+        "raw_titulo": "Ind Apreendido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "WB2365B26AFD4407188D35B243BB0BC28",
+        "srcid": "AA21675D4594DAFC3B60C2AAB4020EB0"
+      }
+    ],
+    "total_filtros": 5,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_ARMAS_MENSAL.png",
+    "atualizado_em": "2026-10-05 17:05:55"
+  },
+  "CRIMES AMBIENTAIS": {
+    "ok": true,
+    "relatorio": "CRIMES AMBIENTAIS",
+    "document_id": "CA22DFD3714F328505ADFD95CC017A43",
+    "pasta": "RELATÓRIOS MENSAIS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (Todos)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2025 a 31/12/2025)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2025",
+          "para": "31/12/2025"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Título Natureza",
+        "raw_titulo": "Título Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "CRIMES CONTRA O MEIO AMBIENTE"
+        ],
+        "pesquisavel": true,
+        "key": "W594AEA4F9B6247C4B902BBE95DBB5A9A",
+        "srcid": "9F0F3FF8469381C11FAD438231958E38"
+      },
+      {
+        "filtro": "Artigo",
+        "raw_titulo": "Artigo (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W7D382E8BB5D742B6B49DB43C87B7417B",
+        "srcid": "4030BB6C42EA011431C6B6A4FACBB77B"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_CRIMES_AMBIENTAIS.png",
+    "atualizado_em": "2026-10-05 17:06:07"
+  },
+  "INTERIOR": {
+    "ok": true,
+    "relatorio": "INTERIOR",
+    "document_id": "1CC2FCE011EC54560CED0080EF8594F6",
+    "pasta": "RELATÓRIOS MENSAIS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2023"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "DEZ"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Exceto: Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/12/2023 a 10/1/2024)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/12/2023",
+          "para": "10/1/2024"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_INTERIOR.png",
+    "atualizado_em": "2026-10-05 17:06:17"
+  },
+  "INTERIOR MENSAL": {
+    "ok": true,
+    "relatorio": "INTERIOR MENSAL",
+    "document_id": "6AEC1B7073473B2C2728BC82ED01FF35",
+    "pasta": "RELATÓRIOS MENSAIS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2022"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Exceto: Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/7/2022 a 5/8/2022)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/7/2022",
+          "para": "5/8/2022"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_INTERIOR_MENSAL.png",
+    "atualizado_em": "2026-10-05 17:06:30"
+  },
+  "PAINEL TESTE ROGER": {
+    "ok": true,
+    "relatorio": "PAINEL TESTE ROGER",
+    "document_id": "F25871761D428AB06E4CBB91E303B6AA",
+    "pasta": "Outros",
+    "filtros": [
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "ROUBO"
+        ],
+        "pesquisavel": true,
+        "key": "W3940E5D4A46840E591D97F04D5740FF3",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WBD4DA22B242C45CE99374193796680E0",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "WBF723D94EABC4C1AB0BF709A45B0BC66",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WD1021F409078499C858E933047753F5B",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "MAR"
+        ],
+        "pesquisavel": true,
+        "key": "WB9619345FE164D45ABC6055DA7639D80",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Data Início Fato",
+        "raw_titulo": "Data Início Fato (3/3/2026 a 3/3/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "3/3/2026",
+          "para": "3/3/2026"
+        },
+        "pesquisavel": false,
+        "key": "W7B813002E0A84BC69965442B85A86EB4",
+        "srcid": "1438FEE14321098A5088F482B8A07628"
+      }
+    ],
+    "total_filtros": 6,
+    "fonte": "inspecao_ao_vivo"
+  },
+  "VÍTIMAS": {
+    "ok": true,
+    "relatorio": "VÍTIMAS",
+    "document_id": "1CC3313911EC5456F4E40080EF8594F6",
+    "pasta": "RELATÓRIOS MENSAIS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/10/2026 a 1/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/10/2026",
+          "para": "1/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      }
+    ],
+    "total_filtros": 6,
+    "fonte": "inspecao_ao_vivo"
+  },
+  "Armas Diário - BO": {
+    "ok": true,
+    "relatorio": "Armas Diário - BO",
+    "document_id": "E3EBB752CD495261ABEA04B70733EAA4",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (7 Selecionados)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2024",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2023"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2018 a 31/10/2024)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2018",
+          "para": "31/10/2024"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WF76318C6C0F248BDBF17FF49482AD584",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Natureza",
+        "raw_titulo": "Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WC2F3D4C35813452DB99316A9E9DD773E",
+        "srcid": "5167842541EDA5092DC2B886C00020E8"
+      },
+      {
+        "filtro": "Tipo Natureza",
+        "raw_titulo": "Tipo Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WCD8CF93B72264E5C9C824FBB42CF9ACB",
+        "srcid": "65D3611E4D47B65A68D3D8B5FD43F53E"
+      },
+      {
+        "filtro": "Título Natureza",
+        "raw_titulo": "Título Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W3592CAA023244DBBA6FD70A5F23BED11",
+        "srcid": "9F0F3FF8469381C11FAD438231958E38"
+      },
+      {
+        "filtro": "Grupo Objeto",
+        "raw_titulo": "Grupo Objeto (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Arma de Fogo"
+        ],
+        "pesquisavel": true,
+        "key": "W7205DA20D26D4DB89972F4CA1B19C3F9",
+        "srcid": "2103559F487110A6D392168947F720C0"
+      },
+      {
+        "filtro": "Ind Apreendido",
+        "raw_titulo": "Ind Apreendido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W9026BB8D43FA49AA810E01882E7244EB",
+        "srcid": "AA21675D4594DAFC3B60C2AAB4020EB0"
+      }
+    ],
+    "total_filtros": 12,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Armas_Di_rio_-_BO.png",
+    "atualizado_em": "2026-10-05 17:07:07"
+  },
+  "Banco de Dados": {
+    "ok": true,
+    "relatorio": "Banco de Dados",
+    "document_id": "6F8294282A4EADCD3105778AC3ADE306",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W056C3F21E8D3493B896418AF2919BAAB",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2024 a 15/1/2024)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2024",
+          "para": "15/1/2024"
+        },
+        "pesquisavel": false,
+        "key": "W964F96B763E644BE8BD9D717D2B6D963",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2024"
+        ],
+        "pesquisavel": true,
+        "key": "WA8B0B2519D8C4073A2A198E8E29E7B03",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "JAN"
+        ],
+        "pesquisavel": true,
+        "key": "W235299C4C9464F869B5EE35DEBE2505F",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "ROUBO"
+        ],
+        "pesquisavel": true,
+        "key": "WDBA3724FADEF437BA8D09573DFCD12D4",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      }
+    ],
+    "total_filtros": 5,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Banco_de_Dados.png",
+    "atualizado_em": "2026-10-05 17:07:18"
+  },
+  "banco de objetos": {
+    "ok": true,
+    "relatorio": "banco de objetos",
+    "document_id": "27F279582740EA6E949837A4D1CFFF8A",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2025"
+        ],
+        "pesquisavel": true,
+        "key": "W99C3AD762EE043A8859752F66FDDC056",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WB04F50847FAF4829BB64E5A5F9167650",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "W90CF80065147418481A0EDAA01D437C6",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "JAN"
+        ],
+        "pesquisavel": true,
+        "key": "W4CDD9A8E66A646AEBCB5D2E850D83A0C",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2025 a 1/1/2025)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2025",
+          "para": "1/1/2025"
+        },
+        "pesquisavel": false,
+        "key": "W20E82B3CF15C454B95F5E3220F09B4F2",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Subgrupo Objeto",
+        "raw_titulo": "Subgrupo Objeto (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Exceto: Sem Informação"
+        ],
+        "pesquisavel": true,
+        "key": "WBCE8AA9FC8194330B166BD43506AA372",
+        "srcid": "8BBC2EC64477D972BC39CA87ABAA6674"
+      },
+      {
+        "filtro": "Qualificação de Objeto",
+        "raw_titulo": "Qualificação de Objeto (4 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "ROUBADO",
+          "APREENDIDO",
+          "FURTADO",
+          "EXTRAVIADO"
+        ],
+        "pesquisavel": true,
+        "key": "WD0BA3F7224D24425AFBF8F603BAFDFB9",
+        "srcid": "84F93538417E36AB7B1D37B7D6021A41"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_banco_de_objetos.png",
+    "atualizado_em": "2026-10-05 17:07:29"
+  },
+  "Desaparecimento de Pessoas DW": {
+    "ok": true,
+    "relatorio": "Desaparecimento de Pessoas DW",
+    "document_id": "C9368806B64057BEE76134B494857C52",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2025"
+        ],
+        "pesquisavel": true,
+        "key": "W4D4B979993E742F68780027368374429",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WCF75615A263D4650816FA0710877F4D5",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W731BFD9CDB17439FA42D0D45E36CD086",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2025 a 1/1/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2025",
+          "para": "1/1/2026"
+        },
+        "pesquisavel": false,
+        "key": "WBCC3CD3C7BED47AB8AA35F1689A2BDEC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W34C1D72203EB4E7BAD58C8409BA5620F",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (16 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "BUSCA DE PESSOAS DESAPARECIDAS",
+          "DESAPARECIMENTO DE PESSOA",
+          "DESAPARECIMENTO DE PESSOA - BUSCA DE PESSOAS DESAPARECIDAS",
+          "DESAPARECIMENTO DE PESSOA - CONFLITO DE GUARDA/TUTELA/CURATELA",
+          "DESAPARECIMENTO DE PESSOA - CONFLITOS FAMILIARES",
+          "DESAPARECIMENTO DE PESSOA - FUGA COM NAMORADO(A)",
+          "DESAPARECIMENTO DE PESSOA - FUGA DE INSTITUIÇÃO",
+          "DESAPARECIMENTO DE PESSOA - FUGA DO LAR",
+          "DESAPARECIMENTO DE PESSOA - SITUAÇÃO DE RUA",
+          "DESAPARECIMENTO DE PESSOA - TRANSFERÊNCIA IRREGULAR DE GUARDA",
+          "DESAPARECIMENTO DE PESSOA - VITIMA DE ACIDENTE, INTEMPÉRIE CALAMIDADE E ETC.",
+          "DESAPARECIMENTO DE PESSOA MAIOR",
+          "DESAPARECIMENTO DE PESSOA MENOR",
+          "DESAPARECIMENTO DE PESSOAS",
+          "ECA - DEIXAR O PAI, A MÃE OU O RESPONSÁVEL LEGAL, DE FORMA DOLOSA, DE COMUNICAR À AUTORIDADE PÚBLICA O DESAPARECIMENTO DE CRIANÇA OU ADOLESCENT",
+          "OUTROS TIPOS DE DESAPARECIMENTO"
+        ],
+        "pesquisavel": true,
+        "key": "W92E228315447437BA8B0B6ADF22D5707",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Desaparecimento_de_Pessoas_DW.png",
+    "atualizado_em": "2026-10-05 17:07:40"
+  },
+  "Geral - Extra": {
+    "ok": true,
+    "relatorio": "Geral - Extra",
+    "document_id": "80837905C0410ED98A9E18BDCFC5B9A4",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2016 a 31/12/2016)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2016",
+          "para": "31/12/2016"
+        },
+        "pesquisavel": false,
+        "key": "W8988019DE4C64224A9A1DDF9D819CC6F",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2016"
+        ],
+        "pesquisavel": true,
+        "key": "W829F27613C204E9E93A5EFDE8DA8DC9E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WA47B0B8B745344D394BB16F1414BEF29",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W30992A00D4E04223AA8FD182F6F020AA",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "WCA14EA4860EA4603903A893609126D76",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W7B6BB1369F8A446685D25AC717BE258D",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Geral_-_Extra.png",
+    "atualizado_em": "2026-10-05 17:07:52"
+  },
+  "Geral - Mensal": {
+    "ok": true,
+    "relatorio": "Geral - Mensal",
+    "document_id": "A7E8585A11EC634369270080EF255755",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "OUT"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/9/2026 a 1/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/9/2026",
+          "para": "1/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WDF3E67FF7783424E95C22209118C9447",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      }
+    ],
+    "total_filtros": 5,
+    "fonte": "inspecao_ao_vivo"
+  },
+  "Geral - Policia Militar": {
+    "ok": true,
+    "relatorio": "Geral - Policia Militar",
+    "document_id": "C6043E1E184C8FEA3E5FFCA65E2CF8B4",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2024"
+        ],
+        "pesquisavel": true,
+        "key": "W4D4B979993E742F68780027368374429",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WCF75615A263D4650816FA0710877F4D5",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "FEV"
+        ],
+        "pesquisavel": true,
+        "key": "W731BFD9CDB17439FA42D0D45E36CD086",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/2/2025 a 5/3/2025)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/2/2025",
+          "para": "5/3/2025"
+        },
+        "pesquisavel": false,
+        "key": "WBCC3CD3C7BED47AB8AA35F1689A2BDEC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W34C1D72203EB4E7BAD58C8409BA5620F",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WDAF86204A3EF42F48A29452967CA6A68",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Tipo Natureza",
+        "raw_titulo": "Tipo Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "TÍPICA"
+        ],
+        "pesquisavel": true,
+        "key": "W5C23826FB30C4BD397C169E0FFAC5A50",
+        "srcid": "65D3611E4D47B65A68D3D8B5FD43F53E"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Geral_-_Policia_Militar.png",
+    "atualizado_em": "2026-10-05 17:08:19"
+  },
+  "Indicadores - Roubo e Furto": {
+    "ok": true,
+    "relatorio": "Indicadores - Roubo e Furto",
+    "document_id": "11B5D05C894A9FF5D626BDB18DDEE78E",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "ROUBO",
+          "FURTO"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "SET"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (01/09/2026 a 01/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "01/09/2026",
+          "para": "01/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "W87FECA70A661419890EF625499FA3207",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Indicadores_-_Roubo_e_Furto.png",
+    "atualizado_em": "2026-10-05 17:08:33"
+  },
+  "Interior": {
+    "ok": true,
+    "relatorio": "Interior",
+    "document_id": "33C05BA0454D3EC35F3042BE00B2E772",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2025"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "JUL"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Exceto: Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/7/2025 a 1/8/2025)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/7/2025",
+          "para": "1/8/2025"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Interior.png",
+    "atualizado_em": "2026-10-05 17:08:46"
+  },
+  "Localização de Veículos": {
+    "ok": true,
+    "relatorio": "Localização de Veículos",
+    "document_id": "66EDA3ECFB4632381D2B55BAC77761A8",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "LOCALIZAÇÃO DE VEÍCULO"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "SET"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/9/2026 a 1/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/9/2026",
+          "para": "1/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Localiza_o_de_Ve_culos.png",
+    "atualizado_em": "2026-10-05 17:08:57"
+  },
+  "Vítimas": {
+    "ok": true,
+    "relatorio": "Vítimas",
+    "document_id": "EE36F3A09A458EAFB487079E67B248C6",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "W4D4B979993E742F68780027368374429",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WCF75615A263D4650816FA0710877F4D5",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "SET"
+        ],
+        "pesquisavel": true,
+        "key": "W731BFD9CDB17439FA42D0D45E36CD086",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/9/2026 a 1/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/9/2026",
+          "para": "1/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WBCC3CD3C7BED47AB8AA35F1689A2BDEC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W34C1D72203EB4E7BAD58C8409BA5620F",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      }
+    ],
+    "total_filtros": 5,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_V_timas.png",
+    "atualizado_em": "2026-10-05 17:09:08"
+  },
+  "Vítimas/Autor Relacionado": {
+    "ok": true,
+    "relatorio": "Vítimas/Autor Relacionado",
+    "document_id": "FEB60BD4B547639CD72153B0EED47578",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (5 Selecionados)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2023",
+          "2021",
+          "2022",
+          "2024",
+          "2020"
+        ],
+        "pesquisavel": true,
+        "key": "W4D4B979993E742F68780027368374429",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WCF75615A263D4650816FA0710877F4D5",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W731BFD9CDB17439FA42D0D45E36CD086",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2020 a 31/12/2024)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2020",
+          "para": "31/12/2024"
+        },
+        "pesquisavel": false,
+        "key": "WBCC3CD3C7BED47AB8AA35F1689A2BDEC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W34C1D72203EB4E7BAD58C8409BA5620F",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Participação Envolvido",
+        "raw_titulo": "Participação Envolvido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SUPOSTO_AUTOR_INFRATOR"
+        ],
+        "pesquisavel": true,
+        "key": "W261DB667530A4F74BE0AA6CE7E6E2B40",
+        "srcid": "8E8514C04952652D64E13D8CCA24377B"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Humaitá"
+        ],
+        "pesquisavel": true,
+        "key": "W514B85F1DB1642BEAFE282F46E94DE78",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Início Fato",
+        "raw_titulo": "Data Início Fato (1/1/2020 a 31/12/2024)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2020",
+          "para": "31/12/2024"
+        },
+        "pesquisavel": false,
+        "key": "W377C3FB91B804851B56EBEBD67177B6C",
+        "srcid": "1438FEE14321098A5088F482B8A07628"
+      },
+      {
+        "filtro": "Ind Furtado",
+        "raw_titulo": "Ind Furtado (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W001CB2914AC84202A60AEFCE7952FB80",
+        "srcid": "9C74EEB64DF0EF0D1278768C1710E22F"
+      },
+      {
+        "filtro": "Envolvido Nome",
+        "raw_titulo": "Envolvido Nome (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "(Filtro de exclusão: 100 itens)"
+        ],
+        "pesquisavel": true,
+        "key": "W3CD93EFD2CCF4C1EBA88D1A764615571",
+        "srcid": "8A3F1FD44EA38853816E8892B86D8631"
+      }
+    ],
+    "total_filtros": 10,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_V_timas_Autor_Relacionado.png",
+    "atualizado_em": "2026-10-05 17:09:20"
+  },
+  "BANCO GERAL DE CELULAR": {
+    "ok": true,
+    "relatorio": "BANCO GERAL DE CELULAR",
+    "document_id": "3540FA01D840B4F5392B848A2AA29282",
+    "pasta": "SSP DADOS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WB39635A42DFD4FF89F50A0BDEFF75F47",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "Subgrupo Objeto",
+        "raw_titulo": "Subgrupo Objeto (3 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Celular PANTECH",
+          "Celulares",
+          "Outros Celulares"
+        ],
+        "pesquisavel": true,
+        "key": "WA82A1D4F090A4BC4BAA3A4E82994B800",
+        "srcid": "8BBC2EC64477D972BC39CA87ABAA6674"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W6B4AA52F5AAE418BAEBF3173752C03EF",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W17581542230C486DB46AE0338F8C288B",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2026 a 31/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2026",
+          "para": "31/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WED69860DE251489DB476092EAB745B5C",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "WF66340BF685D472090B4417B2A9521AB",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (11 Selecionados)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "JAN",
+          "FEV",
+          "MAR",
+          "ABR",
+          "MAI",
+          "JUN",
+          "JUL",
+          "AGO",
+          "SET",
+          "OUT",
+          "NOV"
+        ],
+        "pesquisavel": true,
+        "key": "W5B98BD49C7D946E9B30D648D027FC255",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Participação Envolvido Relacionado",
+        "raw_titulo": "Participação Envolvido Relacionado (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "VÍTIMA"
+        ],
+        "pesquisavel": true,
+        "key": "W39857F24E1564E1C93B8C4FD0D0B5F3C",
+        "srcid": "B4FAF185489E233FB61497B25F2F8664"
+      },
+      {
+        "filtro": "Ind Recuperado",
+        "raw_titulo": "Ind Recuperado (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WD73B22B944954D5D9489F688640C97B2",
+        "srcid": "4B7890494A02B629D087EAA0F86DA9AC"
+      }
+    ],
+    "total_filtros": 9,
+    "fonte": "inspecao_ao_vivo"
+  },
+  "CHASSIS ROUBO E FURTO": {
+    "ok": true,
+    "relatorio": "CHASSIS ROUBO E FURTO",
+    "document_id": "780F240D3B42ADC034A1D090784CE296",
+    "pasta": "SSP DADOS",
+    "filtros": [
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "ROUBO",
+          "FURTO"
+        ],
+        "pesquisavel": true,
+        "key": "W2FBEEB972DE14ACCAD9DB63BD2142E2F",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (4 Selecionados)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2022",
+          "2021",
+          "2023",
+          "2024"
+        ],
+        "pesquisavel": true,
+        "key": "W13381B3495944D90B2121023AAFE7D48",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "Grupo Objeto",
+        "raw_titulo": "Grupo Objeto (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Veículo"
+        ],
+        "pesquisavel": true,
+        "key": "WFFD4CA85012746509703EB9BCDC85034",
+        "srcid": "2103559F487110A6D392168947F720C0"
+      }
+    ],
+    "total_filtros": 3,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_CHASSIS_ROUBO_E_FURTO.png",
+    "atualizado_em": "2026-10-05 17:09:43"
+  },
+  "COMPARATIVO GERAL 2023 E 2024": {
+    "ok": true,
+    "relatorio": "COMPARATIVO GERAL 2023 E 2024",
+    "document_id": "0623F865334CCB37E8DEEE874A4536FB",
+    "pasta": "SSP DADOS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (2 Selecionados)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2025",
+          "2024"
+        ],
+        "pesquisavel": true,
+        "key": "WFB32A8BD071446D9B83AB53A205E0EA5",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "W4822E487EB294FE0ABF8E2C362332BEC",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W83C3737D05D94B52BC606071F556FA8E",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2024 a 31/12/2025)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2024",
+          "para": "31/12/2025"
+        },
+        "pesquisavel": false,
+        "key": "W4069CD65C9DA44919B9CAF0D8BEFBB09",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      }
+    ],
+    "total_filtros": 4,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_COMPARATIVO_GERAL_2023_E_2024.png",
+    "atualizado_em": "2026-10-05 17:09:54"
+  },
+  "Crimes Ambientais": {
+    "ok": true,
+    "relatorio": "Crimes Ambientais",
+    "document_id": "10162D5D7647358743BAB5AC68F25FB6",
+    "pasta": "SSP DADOS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "SET"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/9/2026 a 1/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/9/2026",
+          "para": "1/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Título Natureza",
+        "raw_titulo": "Título Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "CRIMES CONTRA O MEIO AMBIENTE"
+        ],
+        "pesquisavel": true,
+        "key": "W594AEA4F9B6247C4B902BBE95DBB5A9A",
+        "srcid": "9F0F3FF8469381C11FAD438231958E38"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Crimes_Ambientais.png",
+    "atualizado_em": "2026-10-05 17:10:06"
+  },
+  "CRIMES CONTRA IDOSOS": {
+    "ok": true,
+    "relatorio": "CRIMES CONTRA IDOSOS",
+    "document_id": "654D66ED884E0ADC7B47D38B9F90EB87",
+    "pasta": "SSP DADOS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2025"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2025 a 31/5/2025)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2025",
+          "para": "31/5/2025"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Legislação Natureza",
+        "raw_titulo": "Legislação Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "LEI 10.741"
+        ],
+        "pesquisavel": true,
+        "key": "WFEC08F0BE39B429D965CD0080806429B",
+        "srcid": "5ED8677B4C84AF3471CDCDB046D81002"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_CRIMES_CONTRA_IDOSOS.png",
+    "atualizado_em": "2026-10-05 17:10:16"
+  },
+  "ECA": {
+    "ok": true,
+    "relatorio": "ECA",
+    "document_id": "732C8DD6CF4DAD1A6F0A849A351172DC",
+    "pasta": "SSP DADOS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2020"
+        ],
+        "pesquisavel": true,
+        "key": "W4D4B979993E742F68780027368374429",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WCF75615A263D4650816FA0710877F4D5",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W1BE5A12CD75A49EFABB35A11FE8797F2",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W731BFD9CDB17439FA42D0D45E36CD086",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2020 a 31/12/2020)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2020",
+          "para": "31/12/2020"
+        },
+        "pesquisavel": false,
+        "key": "WBCC3CD3C7BED47AB8AA35F1689A2BDEC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W34C1D72203EB4E7BAD58C8409BA5620F",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Legislação Natureza",
+        "raw_titulo": "Legislação Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W4BAE55E4FE024F31A2857621A1CF40FB",
+        "srcid": "5ED8677B4C84AF3471CDCDB046D81002"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (26 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "ECA - ADQUIRIR FOTOGRAFIA OU VÍDEO QUE CONTENHA CENA DE SEXO EXPLÍCITO COM CRIANÇA OU ADOLESCENTE",
+          "ECA - ALICIAR CRIANÇA COM O FIM DE COM ELA PRATICAR ATO LIBIDINOSO",
+          "ECA - CORROMPER MENOR DE 18 ANOS, COM ELE PRATICANDO INFRAÇÃO PENAL",
+          "ECA - DEIXAR AUTORIDADE COMPETENTE DE ORDENAR LIBERAÇÃO DE CRIANÇA OU ADOLESCENTE",
+          "ECA - DEIXAR AUTORIDADE POLICIAL RESPONSÁVEL DE COMUNICAR AUTORIDADE JUDICIÁRIA COMPETENTE",
+          "ECA - DEIXAR ENCARREGADO DE MANTER REGISTRO DAS ATIVIDADES DESENVOLVIDAS - MODALIDADE CULPOSA",
+          "ECA - DEIXAR ENCARREGADO DE SERVIÇO DE MANTER REGISTRO DE ATIVIDADES DESENVOLVIDAS",
+          "ECA - DEIXAR MÉDICO DE IDENTIFICAR NEONATO E PARTURIENTE POR OCASIÃO DO PARTO",
+          "ECA - DEIXAR MÉDICO DE IDENTIFICAR NEONATO E PARTURIENTE POR OCASIÃO DO PARTO - MODALIDADE CULPOSA",
+          "ECA - DEIXAR O PAI, A MÃE OU O RESPONSÁVEL LEGAL, DE FORMA DOLOSA, DE COMUNICAR À AUTORIDADE PÚBLICA O DESAPARECIMENTO DE CRIANÇA OU ADOLESCENT",
+          "ECA - DESCUMPRIR DEVERES DO PODER FAMILIAR, TUTELA, GUARDA, OU DETERMINAÇÃO DO JUÍZO OU CONSELHO TUTELAR",
+          "ECA - DESCUMPRIR PRAZO FIXADO EM LEI, BENEFÍCIO DE ADOLESCENTE PRIVADO DE LIBERDADE",
+          "ECA - FORNECER A CRIANÇA OU ADOLESCENTE ARMA, MUNIÇÃO OU EXPLOSIVO",
+          "ECA - FOTOGRAFAR, FILMAR POR QUALQUER MEIO, CENA DE SEXO EXPLÍCITO ENVOLVENDO CRIANÇA OU ADOLESCENTE",
+          "ECA - IMPEDIR AÇÃO DE AUTORIDADE JUDICIÁRIA, CONSELHO TUTELAR OU REPRESENTANTE DO MP",
+          "ECA - PRIVAR CRIANÇA OU ADOLESCENTE DE SUA LIBERDADE APREENDENDO-O SEM SITUAÇÃO DE FLAGRÂNCIA",
+          "ECA - PROMETER ENTREGA DE FILHO A TERCEIRO MEDIANTE PAGA OU RECOMPENSA",
+          "ECA - PROMOVER ATO DE ENVIO DE CRIANÇA OU ADOLESCENTE PARA O EXTERIOR COM O FITO DE OBTER LUCRO",
+          "ECA - SIMULAR PARTICIPAÇÃO DE CRIANÇA OU ADOLESCENTE EM CENA DE SEXO EXPLÍCITO",
+          "ECA - SUBMETER CRIANÇA OU ADOLESCENTE A VEXAME OU A CONSTRANGIMENTO",
+          "ECA - SUBMETER CRIANÇA OU ADOLESCENTE, À PROSTITUIÇÃO OU À EXPLORAÇÃO SEXUAL",
+          "ECA - SUBTRAIR CRIANÇA OU ADOLESCENTE AO PODER DE QUEM O TEM SOB SUA GUARDA",
+          "ECA - TRANSMITIR OU PUBLICAR POR QUALQUER MEIO, CENA CONTENDO SEXO EXPLÍCITO COM CRIANÇA OU ADOLESCENTE",
+          "ECA - VENDER A CRIANÇA OU ADOLESCENTE FOGOS DE ESTAMPIDO OU DE ARTIFÍCIO",
+          "ECA - VENDER A CRIANÇA OU ADOLESCENTE, PRODUTOS QUE CAUSEM DEPENDÊNCIA FÍSICA OU PSÍQUICA",
+          "ECA - VENDER FOTOGRAFIA, VÍDEO E ETC. QUE CONTENHA CENA DE SEXO EXPLÍCITO ENVOLVENDO MENORES"
+        ],
+        "pesquisavel": true,
+        "key": "W5F54FE88C67045989F01C482A269F417",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      }
+    ],
+    "total_filtros": 8,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_ECA.png",
+    "atualizado_em": "2026-10-05 17:10:28"
+  },
+  "Armas - Análise": {
+    "ok": true,
+    "relatorio": "Armas - Análise",
+    "document_id": "150EFE81BB42F33D864EA98575CDCF6C",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2024 a 10/1/2024)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2024",
+          "para": "10/1/2024"
+        },
+        "pesquisavel": false,
+        "key": "W257715B0BB60498A8C542A4947548074",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "JAN"
+        ],
+        "pesquisavel": true,
+        "key": "WB68505573C6B4AFEBE89658E7DFCB3F6",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Tipo Objeto",
+        "raw_titulo": "Tipo Objeto (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Armas e Munições"
+        ],
+        "pesquisavel": true,
+        "key": "W8EF0CB0903A84BD1AF82C2BF4C0C831E",
+        "srcid": "8A949BA145ED064182C8AD908987EF71"
+      },
+      {
+        "filtro": "Grupo Objeto",
+        "raw_titulo": "Grupo Objeto (3 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Arma de Fogo",
+          "Outras Armas e Munições",
+          "Munição"
+        ],
+        "pesquisavel": true,
+        "key": "W8B65660D984C400EA608D79254685F0F",
+        "srcid": "2103559F487110A6D392168947F720C0"
+      },
+      {
+        "filtro": "Ind Apreendido",
+        "raw_titulo": "Ind Apreendido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "WCDB64A32CE2E47E1A5D74B2333169E0D",
+        "srcid": "AA21675D4594DAFC3B60C2AAB4020EB0"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WEB364661D0554FE398C068A1501D0F9A",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Armas_-_An_lise.png",
+    "atualizado_em": "2026-10-05 17:10:39"
+  },
+  "armas apreendida": {
+    "ok": true,
+    "relatorio": "armas apreendida",
+    "document_id": "1069BE8FD84FDD9CF27ADBA1AB4D63A8",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (Todos)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2022 a 30/6/2023)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2022",
+          "para": "30/6/2023"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WF76318C6C0F248BDBF17FF49482AD584",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Grupo Objeto",
+        "raw_titulo": "Grupo Objeto (4 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Arma de Fogo",
+          "Outras Armas e Munições",
+          "Munição",
+          "Explosivo"
+        ],
+        "pesquisavel": true,
+        "key": "WAC2082144B2A45439D8C0F8759C207A6",
+        "srcid": "2103559F487110A6D392168947F720C0"
+      },
+      {
+        "filtro": "Legislação Natureza",
+        "raw_titulo": "Legislação Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "LEI 10.826"
+        ],
+        "pesquisavel": true,
+        "key": "WB0C3E6A724384CB8A7244627CE609463",
+        "srcid": "5ED8677B4C84AF3471CDCDB046D81002"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (4 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "PORTE ILEGAL DE ARMA DE FOGO DE USO PERMITIDO",
+          "POSSE OU PORTE ILEGAL DE ARMA DE FOGO DE USO RESTRITO",
+          "POSSE IRREGULAR DE ARMA DE FOGO DE USO PERMITIDO",
+          "COMÉRCIO ILEGAL DE ARMA DE FOGO"
+        ],
+        "pesquisavel": true,
+        "key": "W0C6358FFAD514AEF9DE044C02F31048F",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Ind Apreendido",
+        "raw_titulo": "Ind Apreendido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W1330924489984701AE537914F7E29B94",
+        "srcid": "AA21675D4594DAFC3B60C2AAB4020EB0"
+      }
+    ],
+    "total_filtros": 10,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_armas_apreendida.png",
+    "atualizado_em": "2026-10-05 17:10:50"
+  },
+  "BANCO GERAL - MEMO": {
+    "ok": true,
+    "relatorio": "BANCO GERAL - MEMO",
+    "document_id": "1EB3364A8B4EF6E2583205BB34D43FAA",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2023"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "DEZ"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (11/12/2023 a 31/12/2023)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "11/12/2023",
+          "para": "31/12/2023"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Bairro Fato",
+        "raw_titulo": "Bairro Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE642AC1AAD954242993A6E0EED3AE290",
+        "srcid": "B62C4AA64AF88B42F9B4329790E63D67"
+      },
+      {
+        "filtro": "Data Início Fato",
+        "raw_titulo": "Data Início Fato",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "",
+          "para": ""
+        },
+        "pesquisavel": false,
+        "key": "W586AE5AEEC8D49929CF5EC209271BF84",
+        "srcid": "1438FEE14321098A5088F482B8A07628"
+      }
+    ],
+    "total_filtros": 9,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_BANCO_GERAL_-_MEMO.png",
+    "atualizado_em": "2026-10-05 17:11:01"
+  },
+  "Dados_Publico_CIESP": {
+    "ok": true,
+    "relatorio": "Dados_Publico_CIESP",
+    "document_id": "6E6EE999CD495480CC1341905FCE5601",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2018 a 31/12/2022)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2018",
+          "para": "31/12/2022"
+        },
+        "pesquisavel": false,
+        "key": "W795164A816FB4DE4A7BF6D0C6806B93D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (4 Selecionados)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2022",
+          "2018",
+          "2019",
+          "2020"
+        ],
+        "pesquisavel": true,
+        "key": "W6B720B5B87D04BB4ADBC787721A3DC9B",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WD9D8E516AE41405D91F6477D4F5123B6",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WB9572F01EF65400D8BD76B9E6F37F4F1",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Ind Lei Maria da Penha",
+        "raw_titulo": "Ind Lei Maria da Penha (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W02449621A6884B2984FE5F79D7D2F734",
+        "srcid": "5F2240D847F94DF76F77448505A5C739"
+      },
+      {
+        "filtro": "Tipo Local Fato",
+        "raw_titulo": "Tipo Local Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W69414D3C961C45B0B22F2971D083B9AA",
+        "srcid": "E67379C94144B3A3B814B585B1387CF2"
+      },
+      {
+        "filtro": "Natureza",
+        "raw_titulo": "Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WC98957D220F04355BB4E35A23E7C28D8",
+        "srcid": "5167842541EDA5092DC2B886C00020E8"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Dados_Publico_CIESP.png",
+    "atualizado_em": "2026-10-05 17:11:13"
+  },
+  "INCENDIO CRIMINOSO- MEMO": {
+    "ok": true,
+    "relatorio": "INCENDIO CRIMINOSO- MEMO",
+    "document_id": "BA23A809654AF06266EB83BDF0F61322",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (Todos)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (11/12/2023 a 31/12/2023)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "11/12/2023",
+          "para": "31/12/2023"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Bairro Fato",
+        "raw_titulo": "Bairro Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE642AC1AAD954242993A6E0EED3AE290",
+        "srcid": "B62C4AA64AF88B42F9B4329790E63D67"
+      },
+      {
+        "filtro": "Data Início Fato",
+        "raw_titulo": "Data Início Fato",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "",
+          "para": ""
+        },
+        "pesquisavel": false,
+        "key": "W586AE5AEEC8D49929CF5EC209271BF84",
+        "srcid": "1438FEE14321098A5088F482B8A07628"
+      },
+      {
+        "filtro": "(Origem) Cod Natureza",
+        "raw_titulo": "(Origem) Cod Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W7663B3BDEA534A1D8E5C2649AA8DC91D",
+        "srcid": "9174E3F94E3C978AE126A9AA4D1CBBB7"
+      },
+      {
+        "filtro": "(Origem) Cod Legislação",
+        "raw_titulo": "(Origem) Cod Legislação (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W36D0DB15FBDC4660A255568FD6DD4ABE",
+        "srcid": "E65C1D5F43A04521C01E55AC0B8D7073"
+      },
+      {
+        "filtro": "Natureza",
+        "raw_titulo": "Natureza (35 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "A CAÇA DA FAUNA SILVESTRE SÃO PROIBIDAS - A) COM VISGOS, ATIRADEIRAS, FUNDAS, BODOQUES, VENENO, INCÊNDIO OU ARMADILHAS QUE MALTRATEM A CAÇA",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - INCÊNDIO ACIDENTAL",
+          "AÇÕES DE PREVENÇÃO CONTRA INCÊNDIO",
+          "DEVASTAÇÃO, SAQUE, INCÊNDIO, DEPREDAÇÃO, DESORDEM DE MODO A CAUSAR DANOS MATERIAIS OU A SUSCITAR TERROR",
+          "ESTACIONAR JUNTO/SOBRE HIDRANTES DE INCÊNDIO, REG. DE ÁGUA/TAMPA DE POÇO VISIT GAL SUB.",
+          "IMPEDIR, DIFICULTAR, OBSTRUIR OU CRIAR EMBARAÇOS À ATUAÇÃO DAS FORÇAS DE SEGURANÇA PÚBLICA, À PERSEGUIÇÃO POLICIAL OU ÀS OPERAÇÕES DE MANUTENÇÃO DA ORDEM, MEDIANTE A COLOCAÇÃO DE BARRICADAS, BLOQUEIOS, OBSTÁCULOS FÍSICOS, INCÊNDIOS, DESTRUIÇÃO DE VIAS, USO DE ARTEFATOS OU QUALQUER OUTRO MEIO DESTINADO A RESTRINGIR O DESLOCAMENTO, A VISIBILIDADE OU A AÇÃO POLICIAL",
+          "INCÊNDIO",
+          "INCÊNDIO - OUTROS TIPOS DE INCÊNDIO",
+          "INCÊNDIO CULPOSO",
+          "INCÊNDIO EM AMONTOADO DE LIXO/ENTULHO",
+          "INCÊNDIO EM CASA HABITADA OU DESTINADA A HABITAÇÃO",
+          "INCÊNDIO EM DEPÓSITO DE EXPLOSIVOS",
+          "INCÊNDIO EM EDIFICAÇÃO",
+          "INCÊNDIO EM EDIFÍCIO PÚBLICO",
+          "INCÊNDIO EM EMBARCAÇÃO, AERONAVE, COMBOIO OU VEICULO DE TRANSPORTE COLETIVO",
+          "INCÊNDIO EM ESTAÇÃO FERROVIÁRIA OU AERÓDROMO",
+          "INCÊNDIO EM ESTALEIRO, FABRICA OU OFICINA",
+          "INCÊNDIO EM LAVOURA, PASTAGEM, MATA OU FLORESTA",
+          "INCÊNDIO EM LIXO OU DEPÓSITO DE COMBUSTÍVEL",
+          "INCÊNDIO EM LOTE BALDIO",
+          "INCÊNDIO EM MATERIAIS PIROFÓRICOS",
+          "INCÊNDIO EM MEIO DE TRANSPORTE",
+          "INCÊNDIO EM POÇO PETROLÍFERO OU GALERIA DE MINERAÇÃO",
+          "INCÊNDIO EM VEGETAÇÃO",
+          "INCÊNDIO PARA OBTER VANTAGEM EM PROVEITO PRÓPRIO",
+          "INCÊNDIOS EM AGLOMERADOS RESIDENCIAIS",
+          "INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR",
+          "INCÊNDIOS EM PLANTAS E DISTRITOS INDUSTRIAIS, PARQUES E DEPÓSITOS",
+          "INCÊNDIOS MENORES",
+          "MONITORAMENTO DE INCÊNDIO FLORESTAL",
+          "ORIENTAÇÃO PREVENTIVA DE INCÊNDIO FLORESTAL",
+          "PRINCÍPIO DE INCÊNDIO",
+          "PROVOCAR INCÊNDIO EM FLORESTA",
+          "PROVOCAR INCÊNDIO EM FLORESTA OU DEMAIS FORMAS DE VEGETAÇÃO - DE FORMA CULPOSA",
+          "PROVOCAR INCÊNDIO EM FLORESTA OU EM DEMAIS FORMAS DE VEGETAÇÃO"
+        ],
+        "pesquisavel": true,
+        "key": "WF81AB7C14816497B9695ABD27EF3881E",
+        "srcid": "5167842541EDA5092DC2B886C00020E8"
+      }
+    ],
+    "total_filtros": 12,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_INCENDIO_CRIMINOSO-_MEMO.png",
+    "atualizado_em": "2026-10-05 17:11:24"
+  },
+  "INTERIOR MENSAL PARA BI GEOPROCESSAMNETO": {
+    "ok": true,
+    "relatorio": "INTERIOR MENSAL PARA BI GEOPROCESSAMNETO",
+    "document_id": "C3FAF51DD14AC4E461F785BE0CC17E8E",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2022"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Exceto: Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2022 a 30/9/2022)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2022",
+          "para": "30/9/2022"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      }
+    ],
+    "total_filtros": 6,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_INTERIOR_MENSAL_PARA_BI_GEOPROCESSAMNETO.png",
+    "atualizado_em": "2026-10-05 17:11:35"
+  },
+  "LOCALIZACAO DE VEICULOS_RELATORIO NOVO": {
+    "ok": true,
+    "relatorio": "LOCALIZACAO DE VEICULOS_RELATORIO NOVO",
+    "document_id": "2616E8B0F841271AC4C2D1A9408825FC",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2023"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "LOCALIZAÇÃO DE VEÍCULO"
+        ],
+        "pesquisavel": true,
+        "key": "WFFAF17B1C5C94497B88A6F496A6B99CE",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (4 Selecionados)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "SET",
+          "OUT",
+          "NOV",
+          "DEZ"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/9/2023 a 10/1/2024)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/9/2023",
+          "para": "10/1/2024"
+        },
+        "pesquisavel": false,
+        "key": "W07453B42239640D4B550F312AFFC259D",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "WF76318C6C0F248BDBF17FF49482AD584",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_LOCALIZACAO_DE_VEICULOS_RELATORIO_NOVO.png",
+    "atualizado_em": "2026-10-05 17:11:46"
+  },
+  "Maquinario_pesado": {
+    "ok": true,
+    "relatorio": "Maquinario_pesado",
+    "document_id": "62F2C60D6741520CE5924C953772C01C",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Data Início Fato",
+        "raw_titulo": "Data Início Fato (31/03/2021 a 31/03/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "31/03/2021",
+          "para": "31/03/2026"
+        },
+        "pesquisavel": false,
+        "key": "WEBB86328F6184BAF82B714F1895F3CB3",
+        "srcid": "1438FEE14321098A5088F482B8A07628"
+      }
+    ],
+    "total_filtros": 1,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Maquinario_pesado.png",
+    "atualizado_em": "2026-10-05 17:11:56"
+  },
+  "ROUBO E FURTO DE CELULAR": {
+    "ok": true,
+    "relatorio": "ROUBO E FURTO DE CELULAR",
+    "document_id": "41A4F2E97C47494AA90DF5ABB9F98F4C",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WB39635A42DFD4FF89F50A0BDEFF75F47",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "Subgrupo Objeto",
+        "raw_titulo": "Subgrupo Objeto (3 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Celular PANTECH",
+          "Celulares",
+          "Outros Celulares"
+        ],
+        "pesquisavel": true,
+        "key": "WA82A1D4F090A4BC4BAA3A4E82994B800",
+        "srcid": "8BBC2EC64477D972BC39CA87ABAA6674"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "ROUBO",
+          "FURTO"
+        ],
+        "pesquisavel": true,
+        "key": "W6B4AA52F5AAE418BAEBF3173752C03EF",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W17581542230C486DB46AE0338F8C288B",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/9/2026 a 1/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/9/2026",
+          "para": "1/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WED69860DE251489DB476092EAB745B5C",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "WF66340BF685D472090B4417B2A9521AB",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "SET"
+        ],
+        "pesquisavel": true,
+        "key": "W5B98BD49C7D946E9B30D648D027FC255",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      }
+    ],
+    "total_filtros": 7,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_ROUBO_E_FURTO_DE_CELULAR.png",
+    "atualizado_em": "2026-10-05 17:12:07"
+  },
+  "Treinamento Detran": {
+    "ok": true,
+    "relatorio": "Treinamento Detran",
+    "document_id": "31C2BF233E47E6A1C5C3DB889C838E5F",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W3EBAEF1B33C54CCC83BB34FAE27EEFEA",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2023"
+        ],
+        "pesquisavel": true,
+        "key": "W0920593D6BD14D9C9654D6B9CBAF8FB8",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "JAN"
+        ],
+        "pesquisavel": true,
+        "key": "WB263BF367F1740CBBC3BDC6A08388F0A",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Natureza",
+        "raw_titulo": "Natureza (26 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "ACIDENTE DE TRÂNSITO - AUTO LESÃO",
+          "ACIDENTE DE TRÂNSITO COM PRODUTO PERIGOSO",
+          "ACIDENTE DE TRÂNSITO COM VÍTIMA",
+          "ACIDENTE DE TRÂNSITO COM VÍTIMA FATAL PROVOCADO PELA PRÓPRIA VÍTIMA",
+          "ACIDENTE DE TRÂNSITO SEM FERIDOS",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - ABALROAMENTO",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - CAPOTAMENTO",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - COLISÃO COM OBJETO FIXO",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - COLISÃO COM OBJETO MÓVEL",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - COLISÃO COM VEÍCULO AÉREO",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - COLISÃO COM VEÍCULO AQUÁTICO",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - COLISÃO FRONTAL",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - COLISÃO LATERAL",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - COLISÃO TRANSVERSAL",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - COLISÃO TRASEIRA",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - ENGAVETAMENTO",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - INCÊNDIO ACIDENTAL",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - QUEDA DE CICLISTA / MOTOCICLISTA",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - SAÍDA DE PISTA",
+          "ACIDENTE DE TRÂNSITO SEM VÍTIMA - TOMBAMENTO",
+          "AUTO LESÃO - ACIDENTE DE TRÂNSITO",
+          "DANO EM VEÍCULO NO TRÂNSITO",
+          "DESOBEDECER ÀS ORDENS EMANADAS DE AUTORIDADE COMPETENTE DE TRÂNSITO OU DOS SEUS AGENTES",
+          "FISCALIZAÇÃO PREVENTIVA DE TRÂNSITO",
+          "INFRAÇÃO DE TRÂNSITO",
+          "MORTE ACIDENTAL DE TRÂNSITO"
+        ],
+        "pesquisavel": true,
+        "key": "W731028F0EE624268A85AB31733BC1069",
+        "srcid": "5167842541EDA5092DC2B886C00020E8"
+      },
+      {
+        "filtro": "Participação Envolvido",
+        "raw_titulo": "Participação Envolvido (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "VÍTIMA",
+          "SUPOSTO_AUTOR_INFRATOR"
+        ],
+        "pesquisavel": true,
+        "key": "W735842A449024044A564AF115AD1BA8B",
+        "srcid": "8E8514C04952652D64E13D8CCA24377B"
+      }
+    ],
+    "total_filtros": 5,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_Treinamento_Detran.png",
+    "atualizado_em": "2026-10-05 17:12:17"
+  },
+  "VÍTIMAS NOVO COM RELATO": {
+    "ok": true,
+    "relatorio": "VÍTIMAS NOVO COM RELATO",
+    "document_id": "A26CA7AA8A4C22AC3F7B90974E58C5B8",
+    "pasta": "Meus relatórios (Raiz)",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/5/2026 a 31/5/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/5/2026",
+          "para": "31/5/2026"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Grupo Natureza",
+        "raw_titulo": "Grupo Natureza (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WAD9FB726BD4447409876A8A057BD25CF",
+        "srcid": "FFB96FBD4AFEA2CD8B2320A77B275366"
+      },
+      {
+        "filtro": "Participação Envolvido",
+        "raw_titulo": "Participação Envolvido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "VÍTIMA"
+        ],
+        "pesquisavel": true,
+        "key": "W42346F9DDDFE4DB384CEA66A78C7C259",
+        "srcid": "8E8514C04952652D64E13D8CCA24377B"
+      },
+      {
+        "filtro": "Tipo Natureza",
+        "raw_titulo": "Tipo Natureza (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "TÍPICA"
+        ],
+        "pesquisavel": true,
+        "key": "W9F39CE7322E94536B81FB8934545D025",
+        "srcid": "65D3611E4D47B65A68D3D8B5FD43F53E"
+      }
+    ],
+    "total_filtros": 8,
+    "screenshot": "D:\\Documentos\\2026\\MCP_SINESP\\downloads\\_erros\\filtro_V_TIMAS_NOVO_COM_RELATO.png",
+    "atualizado_em": "2026-10-05 17:12:28"
+  },
+  "Autores": {
+    "ok": true,
+    "relatorio": "Autores",
+    "document_id": "51D007B8A04213CE85B65B9D41B0CF44",
+    "pasta": "RELATÓRIOS MENSAIS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (2 Selecionados)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2023",
+          "2024"
+        ],
+        "pesquisavel": true,
+        "key": "W4D4B979993E742F68780027368374429",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "WCF75615A263D4650816FA0710877F4D5",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "W731BFD9CDB17439FA42D0D45E36CD086",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/1/2019 a 31/12/2019)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/1/2019",
+          "para": "31/12/2019"
+        },
+        "pesquisavel": false,
+        "key": "WBCC3CD3C7BED47AB8AA35F1689A2BDEC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO"
+        ],
+        "pesquisavel": true,
+        "key": "W34C1D72203EB4E7BAD58C8409BA5620F",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Participação Envolvido",
+        "raw_titulo": "Participação Envolvido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SUPOSTO_AUTOR_INFRATOR"
+        ],
+        "pesquisavel": true,
+        "key": "W261DB667530A4F74BE0AA6CE7E6E2B40",
+        "srcid": "8E8514C04952652D64E13D8CCA24377B"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "Manaus"
+        ],
+        "pesquisavel": true,
+        "key": "W514B85F1DB1642BEAFE282F46E94DE78",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Envolvido Faixa Etária",
+        "raw_titulo": "Envolvido Faixa Etária (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "0 a 11 anos",
+          "12 a 17 anos"
+        ],
+        "pesquisavel": true,
+        "key": "W74EBD9389EFA418B933145223D914201",
+        "srcid": "84E7E4494E05B1937A05BC812ABF8424"
+      }
+    ],
+    "total_filtros": 8,
+    "fonte": "inspecao_ao_vivo"
+  },
+  "Autores (Mensal)": {
+    "document_id": "2A81AD419844D11C65DEF29F1DE55A60",
+    "relatorio": "AUTORES",
+    "pasta": "RELATÓRIOS MENSAIS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/10/2026",
+          "para": "31/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Participação Envolvido",
+        "raw_titulo": "Participação Envolvido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SUPOSTO_AUTOR_INFRATOR"
+        ],
+        "pesquisavel": true,
+        "key": "W54764C99DA474B1E8D2C1F3C8CDEA3CC",
+        "srcid": "8E8514C04952652D64E13D8CCA24377B"
+      }
+    ],
+    "total_filtros": 7,
+    "atualizado_em": "2026-10-26 16:15:00"
+  },
+  "AUTORES": {
+    "ok": true,
+    "relatorio": "AUTORES",
+    "document_id": "2A81AD419844D11C65DEF29F1DE55A60",
+    "pasta": "RELATÓRIOS MENSAIS",
+    "filtros": [
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WCE9D12B8614C4E6BB445E1A49088EB3E",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      },
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (Todos)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Município Fato",
+        "raw_titulo": "Município Fato (Todos)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [],
+        "pesquisavel": true,
+        "key": "WE14AC43B9A4845CB924B6F6EB6128267",
+        "srcid": "D428D57441746ACC8BE89FAEDE3EEB33"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/10/2026 a 1/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/10/2026",
+          "para": "1/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Participação Envolvido",
+        "raw_titulo": "Participação Envolvido (1 Selecionado)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "SUPOSTO_AUTOR_INFRATOR"
+        ],
+        "pesquisavel": true,
+        "key": "W54764C99DA474B1E8D2C1F3C8CDEA3CC",
+        "srcid": "8E8514C04952652D64E13D8CCA24377B"
+      }
+    ],
+    "total_filtros": 7,
+    "fonte": "inspecao_ao_vivo"
+  },
+  "Geral - Mensal SEM MÉTRICA": {
+    "ok": true,
+    "relatorio": "Geral - Mensal SEM MÉTRICA",
+    "document_id": "D0D55F4E6A49286E7AC0A8A62D8458ED",
+    "pasta": "RELATÓRIOS DE EXPORTAÇÃO DE DADOS PADRÃO",
+    "filtros": [
+      {
+        "filtro": "UF Fato",
+        "raw_titulo": "UF Fato (1 Selecionado)",
+        "tipo": "selecao_uf",
+        "valores_padrao": [
+          "Amazonas"
+        ],
+        "pesquisavel": true,
+        "key": "W9BFA8652999D4A5BA139ADC7AB077143",
+        "srcid": "542D8DBE4F52AF6DE9340F97732CCE3B"
+      },
+      {
+        "filtro": "Mês Início Fato",
+        "raw_titulo": "Mês Início Fato (1 Selecionado)",
+        "tipo": "selecao_mes",
+        "valores_padrao": [
+          "OUT"
+        ],
+        "pesquisavel": true,
+        "key": "WFC08E53CBFAE4AEBA4A07BD4CB3365DA",
+        "srcid": "A83882734B2E3FECE75194BCEE0B2516"
+      },
+      {
+        "filtro": "Ind Tentativa",
+        "raw_titulo": "Ind Tentativa (2 Selecionados)",
+        "tipo": "selecao_multipla",
+        "valores_padrao": [
+          "NÃO",
+          "SIM"
+        ],
+        "pesquisavel": true,
+        "key": "W12ED2E1384AC4CC99E1CBAB377078B18",
+        "srcid": "65C9E1D7455A27BD7A0ECB99D55EB5AC"
+      },
+      {
+        "filtro": "Data Registro",
+        "raw_titulo": "Data Registro (1/9/2026 a 1/10/2026)",
+        "tipo": "intervalo_data",
+        "valores_padrao": {
+          "de": "1/9/2026",
+          "para": "1/10/2026"
+        },
+        "pesquisavel": false,
+        "key": "WA82E3C303BE349AE9EB6EF5AD125DEDC",
+        "srcid": "527F006048086E0B277B08B73C36C532"
+      },
+      {
+        "filtro": "Ano Início Fato",
+        "raw_titulo": "Ano Início Fato (1 Selecionado)",
+        "tipo": "selecao_ano",
+        "valores_padrao": [
+          "2026"
+        ],
+        "pesquisavel": true,
+        "key": "WDF3E67FF7783424E95C22209118C9447",
+        "srcid": "F8019FAC48C0D259FE74588FFDAC3A0D"
+      }
+    ],
+    "total_filtros": 5,
+    "fonte": "inspecao_ao_vivo"
+  }
+}
